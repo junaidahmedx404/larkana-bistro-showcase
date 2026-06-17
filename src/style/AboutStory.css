@@ -1,0 +1,205 @@
+.bistro-about {
+  background-color: var(--bistro-white);
+  padding: 6rem 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow: hidden;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+/* Left Side: Layered Image Stack Architecture */
+.about-visual-side {
+  position: relative;
+  width: 100%;
+}
+
+.image-stack-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  height: 500px;
+  margin: 0 auto;
+}
+
+.main-image-box {
+  width: 75%;
+  height: 420px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(30, 30, 36, 0.08);
+}
+
+.about-img-main {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.offset-image-box {
+  position: absolute;
+  bottom: 30px;
+  right: 0;
+  width: 50%;
+  height: 240px;
+  border-radius: 16px;
+  border: 6px solid var(--bistro-white);
+  overflow: hidden;
+  box-shadow: 0 24px 48px rgba(30, 30, 36, 0.15);
+  z-index: 2;
+}
+
+.about-img-offset {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Floating Experience Counter */
+.experience-badge {
+  position: absolute;
+  top: 40px;
+  right: 15%;
+  background-color: var(--bistro-dark);
+  color: var(--bistro-white);
+  padding: 1rem 1.5rem;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 12px 30px rgba(30, 30, 36, 0.2);
+  z-index: 3;
+}
+
+.exp-years {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--bistro-primary);
+  line-height: 1;
+}
+
+.exp-text {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Right Side: Typography & Content Mechanics */
+.about-tagline {
+  display: inline-block;
+  color: var(--bistro-primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 0.75rem;
+}
+
+.about-heading {
+  font-size: clamp(2.2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  color: var(--bistro-dark);
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-bottom: 1.5rem;
+}
+
+.text-orange {
+  color: var(--bistro-primary);
+}
+
+.about-paragraph {
+  color: var(--bistro-muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+
+.highlight-box {
+  border-left: 3px solid var(--bistro-primary);
+  padding-left: 1.25rem;
+  color: var(--bistro-dark);
+  font-weight: 600;
+}
+
+/* Authority Stats Block */
+.about-stats-row {
+  display: flex;
+  gap: 3rem;
+  margin-top: 2.5rem;
+  border-top: 1px solid rgba(30, 30, 36, 0.08);
+  padding-top: 2rem;
+}
+
+.stat-item .stat-number {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--bistro-dark);
+  margin-bottom: 0.25rem;
+  letter-spacing: -0.5px;
+}
+
+.stat-item .stat-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--bistro-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Fluid Responsive Breakpoints */
+@media (max-width: 992px) {
+  .bistro-about {
+    padding: 4rem 0;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  .about-content-side {
+    text-align: center;
+  }
+  .highlight-box {
+    text-align: left;
+    max-width: 550px;
+    margin: 0 auto 1.25rem auto;
+  }
+  .about-stats-row {
+    justify-content: center;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-stack-wrapper {
+    height: 380px;
+  }
+  .main-image-box {
+    height: 320px;
+  }
+  .offset-image-box {
+    height: 180px;
+    bottom: 10px;
+  }
+  .experience-badge {
+    top: 20px;
+    right: 5%;
+    padding: 0.6rem 1rem;
+  }
+  .exp-years {
+    font-size: 1.5rem;
+  }
+  .about-stats-row {
+    gap: 1.5rem;
+  }
+  .stat-item .stat-number {
+    font-size: 1.8rem;
+  }
+}

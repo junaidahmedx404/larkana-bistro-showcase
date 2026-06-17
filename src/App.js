@@ -1,24 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
-
+import "./App.css";
+import AboutStory from "./pages/AboutStory";
+import RestaurantHero from "./pages/hero";
+import InteractiveMenu from "./pages/InteractiveMenu";
+import ChefSpecials from "./pages/ChefSpecials";
+import FoodieReviews from "./pages/FoodieReviews";
+import TableReservation from "./pages/TableReservation";
+import Navbar from "./component/Navbar";
+import RestaurantFooter from "./component/RestaurantFooter";
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Navbar />
+      <RestaurantHero />
+      <AboutStory />
+      <InteractiveMenu />
+      <ChefSpecials />
+      <FoodieReviews />
+      <TableReservation />
+      <RestaurantFooter/>
+    </>
   );
 }
 

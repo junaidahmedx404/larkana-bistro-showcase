@@ -1,0 +1,170 @@
+/* Typography Baseline */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
+.bistro-hero {
+  background-color: var(--bistro-bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 0 4rem 0; /* Balanced header buffer clearance */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow: hidden;
+}
+
+.bistro-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 5rem;
+  align-items: center;
+  width: 100%;
+}
+
+/* Alert Tag Architecture */
+.bistro-alert-tag {
+  display: inline-flex;
+  align-items: center;
+  background-color: rgba(255, 79, 26, 0.08);
+  color: var(--bistro-primary);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  padding: 0.6rem 1.2rem;
+  border-radius: 100px;
+  margin-bottom: 2rem;
+}
+
+/* Heading Scaling Layer */
+.bistro-main-heading {
+  font-size: clamp(2.8rem, 4.5vw, 4.2rem); /* Dynamic fluid scaling without break-snaps */
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--bistro-dark);
+  letter-spacing: -1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.bistro-highlight {
+  color: var(--bistro-primary);
+}
+
+.bistro-subtext {
+  color: var(--bistro-muted);
+  font-size: 1.1rem;
+  line-height: 1.65;
+  max-width: 500px;
+  margin-bottom: 2.5rem;
+}
+
+/* Interactive Component Actions */
+.bistro-cta-group {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 4rem;
+}
+
+.btn-bistro-action, .btn-bistro-secondary {
+  padding: 1.1rem 2.4rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 12px; /* Smoother corner masking */
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-bistro-action {
+  background-color: var(--bistro-primary);
+  color: var(--bistro-white);
+  box-shadow: 0 8px 24px rgba(255, 79, 26, 0.15);
+}
+
+.btn-bistro-action:hover {
+  background-color: var(--bistro-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(255, 79, 26, 0.25);
+}
+
+.btn-bistro-secondary {
+  background-color: transparent;
+  color: var(--bistro-dark);
+  border: 2px solid rgba(30, 30, 36, 0.1);
+}
+
+.btn-bistro-secondary:hover {
+  border-color: var(--bistro-dark);
+  background-color: rgba(30, 30, 36, 0.02);
+}
+
+/* Feature Strips layout */
+.bistro-mini-features {
+  display: flex;
+  gap: 2.5rem;
+  border-top: 1px solid rgba(30, 30, 36, 0.08);
+  padding-top: 2rem;
+}
+
+.mini-feature {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.mini-feature p {
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: -0.2px;
+  color: var(--bistro-dark);
+}
+
+/* Image Visual Framework Execution */
+.bistro-hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.bistro-circle-bg {
+  position: absolute;
+  width: 110%;
+  aspect-ratio: 1 / 1; /* Enforces a perfect mathematical circle box */
+  background-color: rgba(255, 79, 26, 0.04);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.bistro-hero-pizza-img {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1 / 1; /* Eliminates skew or oval distortions */
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 24px 48px rgba(30, 30, 36, 0.12);
+  position: relative;
+  z-index: 2;
+}
+
+/* Responsive Viewports */
+@media (max-width: 992px) {
+  .bistro-hero {
+    padding-top: 120px;
+  }
+  .bistro-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 4rem;
+  }
+  .bistro-subtext {
+    margin: 0 auto 2.5rem auto;
+  }
+  .bistro-cta-group {
+    justify-content: center;
+  }
+  .bistro-mini-features {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  .bistro-hero-pizza-img {
+    max-width: 320px;
+  }
+}

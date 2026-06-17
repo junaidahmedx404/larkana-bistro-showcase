@@ -1,0 +1,141 @@
+.foodie-reviews {
+  background-color: var(--bistro-bg);
+  padding: 6rem 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Header Context Typography */
+.reviews-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 4rem auto;
+}
+
+.reviews-tagline {
+  color: var(--bistro-primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.reviews-heading {
+  font-size: clamp(2.2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  color: var(--bistro-dark);
+  margin: 0.5rem 0 1rem 0;
+  letter-spacing: -1px;
+}
+
+.reviews-subtext {
+  color: var(--bistro-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Reviews Flexing Card Architecture */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.review-card {
+  background-color: var(--bistro-white);
+  padding: 2.2rem;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(30, 30, 36, 0.03);
+  border: 1px solid rgba(30, 30, 36, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Profile Row Element Framing */
+.review-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.user-profile-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.user-avatar-placeholder {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(255, 79, 26, 0.1);
+  color: var(--bistro-primary);
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+}
+
+.user-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--bistro-dark);
+  line-height: 1.2;
+}
+
+.user-status {
+  font-size: 0.75rem;
+  color: var(--bistro-muted);
+  font-weight: 600;
+}
+
+/* Categorized Metadata Badge */
+.review-badge {
+  background-color: rgba(30, 30, 36, 0.04);
+  color: var(--bistro-dark);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+/* Review Text Content Box */
+.review-content-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.star-rating-row {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.user-review-text {
+  color: var(--bistro-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* Fluid Viewports Compress */
+@media (max-width: 480px) {
+  .review-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .review-badge {
+    align-self: flex-start;
+  }
+}

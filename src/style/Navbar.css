@@ -1,0 +1,178 @@
+.bistro-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: transparent;
+  padding: 1.5rem 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Dynamic State Triggered via Scroll Listener Hook */
+.header-scrolled {
+  background-color: rgba(255, 252, 247, 0.85); /* Matches --bistro-bg opacity base */
+  backdrop-filter: blur(12px); /* Glassmorphic frosting layer effect */
+  -webkit-backdrop-filter: blur(12px);
+  padding: 1rem 0;
+  box-shadow: 0 4px 20px rgba(30, 30, 36, 0.04);
+  border-bottom: 1px solid rgba(30, 30, 36, 0.04);
+}
+
+.header-flex-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand Link System UI */
+.bistro-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.logo-icon {
+  font-size: 1.4rem;
+}
+
+.logo-text {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--bistro-dark);
+  letter-spacing: -0.5px;
+}
+
+.logo-highlight {
+  color: var(--bistro-primary);
+}
+
+/* Desktop Navigation Element Strip */
+.nav-links-list {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  list-style: none;
+}
+
+.nav-links-list a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--bistro-dark);
+  transition: color 0.2s ease;
+}
+
+.nav-links-list a:hover {
+  color: var(--bistro-primary);
+}
+
+/* Header Direct Trigger Element button */
+.btn-nav-reserve {
+  background-color: var(--bistro-dark);
+  color: var(--bistro-white) !important;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-nav-reserve:hover {
+  background-color: var(--bistro-primary);
+  box-shadow: 0 6px 16px rgba(255, 79, 26, 0.25);
+  transform: translateY(-1px);
+}
+
+.mobile-only-cta {
+  display: none;
+}
+
+/* Native Hamburger Animation Framework Layer */
+.mobile-hamburger-trigger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0.5rem;
+  z-index: 1100;
+}
+
+.burger-line {
+  display: block;
+  width: 22px;
+  height: 2.5px;
+  background-color: var(--bistro-dark);
+  border-radius: 2px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Mobile Viewports Transformation Engine */
+@media (max-width: 992px) {
+  .desktop-only-cta {
+    display: none;
+  }
+  
+  .mobile-hamburger-trigger {
+    display: flex;
+  }
+
+  /* Hamburger Active Rotations States */
+  .burger-active .burger-line:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+    background-color: var(--bistro-primary);
+  }
+  .burger-active .burger-line:nth-child(2) {
+    opacity: 0;
+  }
+  .burger-active .burger-line:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+    background-color: var(--bistro-primary);
+  }
+
+  /* Overlay Slide Drawer Navigation */
+  .bistro-nav-bar {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--bistro-bg);
+    box-shadow: -10px 0 30px rgba(30, 30, 36, 0.05);
+    padding: 100px 2rem 2rem 2rem;
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .bistro-nav-bar.nav-active {
+    right: 0;
+  }
+
+  .nav-links-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .nav-links-list a {
+    font-size: 1.15rem;
+    width: 100%;
+    display: block;
+  }
+
+  .mobile-only-cta {
+    display: block;
+    width: 100%;
+    margin-top: 1rem;
+  }
+  
+  .mobile-only-cta .btn-nav-reserve {
+    display: block;
+    text-align: center;
+    padding: 1rem;
+  }
+}

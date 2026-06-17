@@ -1,38 +1,100 @@
-.App {
-  text-align: center;
+/* ==========================================================================
+   THE LARKANA BISTRO - GLOBAL SYSTEM STYLING ENGINE
+   ========================================================================== */
+
+/* 1. Typography Core Setup Injection */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* 2. Global Design System Tokens & Variables */
+:root {
+  /* Brand Primary Accents */
+  --bistro-primary: #FF4F1A;          /* Premium Electric Tangerine */
+  --bistro-primary-hover: #E03E0B;    /* Deep Orange Hue for Interaction */
+  
+  /* Background Context Variations */
+  --bistro-bg: #FFFCF7;               /* Off-White Linen Background */
+  --bistro-white: #FFFFFF;            /* Pure Crisp Card Layering White */
+  
+  /* Monochromatic Text Layer Hierarchies */
+  --bistro-dark: #1E1E24;             /* Onyx Obsidian for Main Headers */
+  --bistro-muted: #5C5E69;            /* Ash Charcoal for Body Descriptions */
+  
+  /* System Structurals */
+  --container-width: 1200px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* 3. Holistic Layout System CSS Resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Prevents sticky header from overlapping anchor tags */
+  -webkit-text-size-adjust: 100%;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+body {
+  background-color: var(--bistro-bg);
+  color: var(--bistro-dark);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden; /* Guards against accidental mobile layouts horizontal bleed */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-.App-link {
-  color: #61dafb;
+/* 4. Global Structural Alignment Container */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 24px;
+  padding-left: 24px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* 5. Fluid Responsive Images Core Safeguard */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 6. Form Element Inheritances */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 7. System Premium Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bistro-bg);
+  border-left: 1px solid rgba(30, 30, 36, 0.04);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 30, 36, 0.15);
+  border-radius: 10px;
+  border: 2px solid var(--bistro-bg);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bistro-primary);
+}
+
+/* 8. Utility Text Accessibility Clamps */
+.text-center { text-align: center; }
+.color-primary { color: var(--bistro-primary); }
+
+/* 9. Focus Ring Optimization for Hardware Controls */
+*:focus-visible {
+  outline: 3px solid var(--bistro-primary);
+  outline-offset: 2px;
 }

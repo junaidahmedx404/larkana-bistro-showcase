@@ -1,0 +1,203 @@
+.bistro-footer {
+  background-color: var(--bistro-dark);
+  color: var(--bistro-white);
+  padding: 5rem 0 0 0; /* Base padding offset clear of sub-strip */
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  border-top: 4px solid var(--bistro-primary);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.6fr 1.2fr 1fr;
+  gap: 4rem;
+  padding-bottom: 4rem;
+}
+
+/* Brand Meta Styling */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  margin-bottom: 1.25rem;
+}
+
+.brand-pitch {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  max-width: 280px;
+  margin-bottom: 1.5rem;
+}
+
+.footer-social-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-link-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.2s ease;
+}
+
+.social-link-icon:hover {
+  background-color: var(--bistro-primary);
+  transform: translateY(-2px);
+}
+
+/* Structural Header Subheadings */
+.footer-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+/* Navigation Lists Layout */
+.footer-links-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.footer-links-list a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.footer-links-list a:hover {
+  color: var(--bistro-primary);
+}
+
+/* Hours Metadata Grid */
+.hours-meta-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hours-meta-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.day-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.5px;
+}
+
+.time-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.kitchen-alert {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem !important;
+  font-size: 0.85rem;
+  color: var(--bistro-primary);
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.alert-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--bistro-primary);
+  display: inline-block;
+}
+
+/* Contact Metrics Styling */
+.contact-meta-text {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+/* Sub-Footer Base Bar Elements */
+.sub-footer-strip {
+  background-color: #141418;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.sub-footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.copyright-notice {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.85rem;
+}
+
+.agency-attribution {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.85rem;
+}
+
+.agency-brand {
+  color: var(--bistro-primary);
+  font-weight: 700;
+}
+
+.agency-brand {
+  color: var(--bistro-primary);
+  font-weight: 700;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.agency-brand:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* Responsive Grid Adjustments */
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem;
+  }
+}
+
+@media (max-width: 568px) {
+  .bistro-footer {
+    padding-top: 4rem;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .brand-pitch {
+    max-width: 100%;
+  }
+  .sub-footer-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}

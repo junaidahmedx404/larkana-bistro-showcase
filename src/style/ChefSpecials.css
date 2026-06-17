@@ -1,0 +1,199 @@
+.chef-specials {
+  background-color: var(--bistro-white);
+  padding: 6rem 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Header Context styling */
+.specials-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 4rem auto;
+}
+
+.specials-tagline {
+  color: var(--bistro-primary);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.specials-heading {
+  font-size: clamp(2.2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  color: var(--bistro-dark);
+  margin: 0.5rem 0 1rem 0;
+  letter-spacing: -1px;
+}
+
+.specials-subtext {
+  color: var(--bistro-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Grid Layout Stack Architecture */
+.specials-flex-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.special-spotlight-card {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  background-color: var(--bistro-bg);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(30, 30, 36, 0.04);
+  border: 1px solid rgba(30, 30, 36, 0.02);
+}
+
+/* Image Containment Zone */
+.special-image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+}
+
+.special-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.premium-spotlight-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: var(--bistro-dark);
+  color: var(--bistro-white);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+/* Info Presentation Box */
+.special-info-container {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.special-title-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.special-dish-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--bistro-dark);
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.special-dish-price {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--bistro-primary);
+  white-space: nowrap;
+}
+
+.special-dish-desc {
+  color: var(--bistro-muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin-bottom: 2rem;
+}
+
+/* Metadata Parameters Layer */
+.dish-metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  background-color: var(--bistro-white);
+  padding: 1.25rem;
+  border-radius: 14px;
+  border: 1px solid rgba(30, 30, 36, 0.04);
+  margin-bottom: 2.5rem;
+}
+
+.meta-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.meta-box .meta-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--bistro-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-box .meta-value {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--bistro-dark);
+}
+
+/* Spotlight CTA Conversion Link */
+.btn-special-order {
+  align-self: flex-start;
+  background-color: var(--bistro-dark);
+  color: var(--bistro-white);
+  border: none;
+  padding: 1rem 2.2rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-special-order:hover {
+  background-color: var(--bistro-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 79, 26, 0.2);
+}
+
+/* Fluid Viewports Compression */
+@media (max-width: 992px) {
+  .special-spotlight-card {
+    grid-template-columns: 1fr;
+  }
+  .special-image-container {
+    height: 300px;
+    min-height: auto;
+  }
+  .special-info-container {
+    padding: 2rem;
+  }
+  .btn-special-order {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .dish-metadata-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    text-align: center;
+  }
+  .special-title-price-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
