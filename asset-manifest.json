@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/larkana-bistro-showcase/static/css/main.22db8ec5.css",
+    "main.js": "/larkana-bistro-showcase/static/js/main.cb36fe94.js",
+    "static/js/453.968c492b.chunk.js": "/larkana-bistro-showcase/static/js/453.968c492b.chunk.js",
+    "index.html": "/larkana-bistro-showcase/index.html",
+    "main.22db8ec5.css.map": "/larkana-bistro-showcase/static/css/main.22db8ec5.css.map",
+    "main.cb36fe94.js.map": "/larkana-bistro-showcase/static/js/main.cb36fe94.js.map",
+    "453.968c492b.chunk.js.map": "/larkana-bistro-showcase/static/js/453.968c492b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.22db8ec5.css",
+    "static/js/main.cb36fe94.js"
+  ]
+}
